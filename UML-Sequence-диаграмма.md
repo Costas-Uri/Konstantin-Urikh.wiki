@@ -4,7 +4,7 @@
 <img width="2959" height="3477" alt="UML Sequence диаграмма" src="https://github.com/user-attachments/assets/e8850eae-c638-434a-8f43-769d7a21c7fe" />
 
 
-## Код для PlantUML: 
+## Код для PlantUML (https://plantuml.com/ru/): 
 ````
 @startuml
 skinparam responseMessageBelowArrow true
