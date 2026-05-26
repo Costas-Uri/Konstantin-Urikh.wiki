@@ -1,5 +1,7 @@
 # ER-диаграмма для системы управления отелями
 
+[Файл .png](https://github.com/Costas-Uri/Konstantin-Urikh/blob/main/%D0%91%D0%B0%D0%B7%D0%B0.png)
+
 <img width="1454" height="1088" alt="База" src="https://github.com/user-attachments/assets/e2631cf3-1a65-463e-a763-58ff99d5a97d" />
 
 
