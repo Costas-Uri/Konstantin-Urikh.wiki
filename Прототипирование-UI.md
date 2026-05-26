@@ -1,12 +1,11 @@
 [Файл прототипа с переходами](https://github.com/Costas-Uri/Konstantin-Urikh/blob/main/4%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%20%D1%81%20%D0%BF%D0%B5%D1%80%D0%B5%D1%85%D0%BE%D0%B4%D0%B0%D0%BC%D0%B8.html)
 
-[Экран 1.html](https://github.com/user-attachments/files/28261516/1.html)
+<img width="1329" height="1137" alt="image" src="https://github.com/user-attachments/assets/f2ec0c79-8e14-4d5b-8f8a-e6f6a9f34a4f" />
+<img width="1338" height="1226" alt="image" src="https://github.com/user-attachments/assets/bf242acc-b091-45fb-8eaa-e2710f275782" />
+<img width="1339" height="1228" alt="image" src="https://github.com/user-attachments/assets/f7490912-3f43-4795-a1bc-f4ad01c40ffd" />
+<img width="1339" height="1225" alt="image" src="https://github.com/user-attachments/assets/9491c346-5c16-48e8-b5c5-37b26708cf2e" />
+<img width="1319" height="1212" alt="image" src="https://github.com/user-attachments/assets/5367421a-f9e2-4138-95d7-d199cc49f1f0" />
 
-[Экран 2.html](https://github.com/user-attachments/files/28261520/2.html)
-
-[Экран 3.html](https://github.com/user-attachments/files/28261543/3.html)
-
-[Экран 4.html](https://github.com/user-attachments/files/28261554/4.html)
 
 
 # Код HTML
