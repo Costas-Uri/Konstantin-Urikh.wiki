@@ -3,7 +3,7 @@
 
 [Файл .png](https://github.com/Costas-Uri/Konstantin-Urikh/blob/main/UML%20Sequence%20%D0%B4%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0.png)
 
-<img width="2959" height="3477" alt="UML Sequence диаграмма" src="https://github.com/user-attachments/assets/e8850eae-c638-434a-8f43-769d7a21c7fe" />
+<img width="1000" height="1175" alt="UML Sequence диаграмма" src="https://github.com/user-attachments/assets/e8850eae-c638-434a-8f43-769d7a21c7fe" />
 
 
 ## Код для PlantUML (https://plantuml.com/ru/): 
