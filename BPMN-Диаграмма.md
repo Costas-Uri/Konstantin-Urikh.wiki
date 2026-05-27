@@ -2,7 +2,7 @@
 
 Процесс создания нескольких смен
 
-Ссылка на [.bpmn файл](https://github.com/Costas-Uri/Konstantin-Urikh/blob/main/%D0%A1%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%BD%D0%B5%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%B8%D1%85%20%D1%81%D0%BC%D0%B5%D0%BD.bpmn)
+Файл [png](https://github.com/Costas-Uri/Konstantin-Urikh/blob/main/BPMN%20%D0%A1%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%BD%D0%B5%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%B8%D1%85%20%D1%81%D0%BC%D0%B5%D0%BD.png)
 
 <img width="950" height="563" alt="BPMN Создание нескольких смен" src="https://github.com/user-attachments/assets/0f3380a4-41cd-41cc-975d-83f53fbd7122" />
 
